@@ -1,0 +1,7 @@
+1:"$Sreact.fragment"
+2:I[8867,["177","static/chunks/app/layout-da98ed2a77918e4f.js"],"Haptics"]
+3:I[4467,[],""]
+4:I[8495,[],""]
+:HL["/learnsum-labor-test/_next/static/css/672d7c8bec14c42f.css","style"]
+:HL["/learnsum-labor-test/_next/static/css/b6387291514ac42a.css","style"]
+0:{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/learnsum-labor-test/_next/static/css/672d7c8bec14c42f.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/learnsum-labor-test/_next/static/css/b6387291514ac42a.css","precedence":"next"}]],["$","html",null,{"lang":"de","className":"__className_c7b319 __className_75b44f h-full antialiased","children":["$","body",null,{"className":"min-h-full flex flex-col okto-skin","children":[["$","$L2",null,{}],["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"xT-lUQyS2PyT7sFZQmXJY"}

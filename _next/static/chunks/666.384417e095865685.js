@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[666],{3666:(e,l,f)=>{f.r(l),f.d(l,{modell:()=>a});var s=f(9790);let t=["#ff1f1f","#ffcc00","#12d69a","#b07cff"],a={mass:.85,h:2.1,baue:()=>{let e=(0,s.h3)(),l=l=>e.stelle(1,1,l,t[Math.floor(l/1.8)%t.length]);return l(0),{modell:e,lebe:l}}}}}]);

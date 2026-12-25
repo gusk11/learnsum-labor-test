@@ -1,0 +1,4 @@
+:HL["/learnsum-labor-test/_next/static/css/672d7c8bec14c42f.css","style"]
+:HL["/learnsum-labor-test/_next/static/css/b6387291514ac42a.css","style"]
+:HL["/learnsum-labor-test/_next/static/css/5cf584d85196e117.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"versuch","param":null,"prefetchHints":0,"slots":{"children":{"name":"id","param":{"type":"d","key":"flammenfaerbung","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"xT-lUQyS2PyT7sFZQmXJY"}

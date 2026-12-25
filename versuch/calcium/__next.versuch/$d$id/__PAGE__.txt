@@ -1,0 +1,7 @@
+1:"$Sreact.fragment"
+2:I[7684,["924","static/chunks/924-6491b470d16e7478.js","351","static/chunks/app/versuch/%5Bid%5D/page-d6fb8f4bd05ab062.js"],"Versuch"]
+3:I[8538,[],"OutletBoundary"]
+4:"$Sreact.suspense"
+:HL["/learnsum-labor-test/_next/static/css/5cf584d85196e117.css","style"]
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"id":"calcium"}],[["$","link","0",{"rel":"stylesheet","href":"/learnsum-labor-test/_next/static/css/5cf584d85196e117.css","precedence":"next"}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"xT-lUQyS2PyT7sFZQmXJY"}
+5:null

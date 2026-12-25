@@ -1,0 +1,7 @@
+1:"$Sreact.fragment"
+2:I[7151,["587","static/chunks/a4202c7a-4981b4914030a34b.js","426","static/chunks/090186ba-f0c1a3a5ce2f85dd.js","296","static/chunks/296-61b286755f0e21d0.js","790","static/chunks/790-db71d626870a8cd3.js","946","static/chunks/946-011ba9ec3a9447fc.js","924","static/chunks/924-6491b470d16e7478.js","184","static/chunks/184-a441a7be6cc52a38.js","974","static/chunks/app/page-3f7d01468283754c.js"],"Auswahl"]
+3:I[8538,[],"OutletBoundary"]
+4:"$Sreact.suspense"
+:HL["/learnsum-labor-test/_next/static/css/5cf584d85196e117.css","style"]
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"versuche":[{"id":"rotkohl","name":"Rotkohl-Regenbogen","text":"Ein Saft, fünf Farben."},{"id":"calcium","name":"Calcium in Wasser","text":"Ein Metall sprudelt, das Wasser wird pink."},{"id":"flammenfaerbung","name":"Bunte Flammen","text":"Vier Salze färben die Flamme bunt."},{"id":"zuckernachweis","name":"Was steckt drin?","text":"Zwei Lebensmittel ohne Etikett: Finde Stärke und Zucker."},{"id":"daniell","name":"Das Daniell-Element","text":"Zwei Metalle, eine Batterie."},{"id":"thiocyanat","name":"Rot auf Knopfdruck","text":"Verschiebe ein Gleichgewicht und sieh ihm dabei zu."}]}],[["$","link","0",{"rel":"stylesheet","href":"/learnsum-labor-test/_next/static/css/5cf584d85196e117.css","precedence":"next"}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"xT-lUQyS2PyT7sFZQmXJY"}
+5:null
